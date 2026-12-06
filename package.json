@@ -9,7 +9,7 @@
     "test:server": "python3 -m unittest discover -s tests -v"
   },
   "dependencies": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "marked": "18.0.13",
     "mermaid": "12.2.0"
   },
